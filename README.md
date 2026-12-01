@@ -8,7 +8,7 @@ Windows 桌面安装版（开箱即用） · Docker / NAS 容器版（`amd64` / 
 
 [![Release](https://img.shields.io/badge/Windows-Setup%20v1.0.0-blue.svg)](https://github.com/Device-xin/Music-Studio/releases/latest)
 [![Docker Hub](https://img.shields.io/badge/Docker-k01ng%2Fmusic--studio-2496ED.svg)](https://hub.docker.com/r/k01ng/music-studio)
-[![License](https://img.shields.io/badge/试用-30天全功能免费试用-emerald.svg)](#-免费试用与激活说明)
+[![License](https://img.shields.io/badge/社区版-免费可用%20·%2030天全功能体验-emerald.svg)](#-社区版与会员版说明)
 
 </div>
 
@@ -111,13 +111,14 @@ services:
 
 ---
 
-## 🔐 免费试用与激活说明
+## 🎵 社区版与会员版说明
 
-- **30 天全功能免费试用**：首次安装或启动容器后自动开启 **30 天全功能免费试用**，可完整体验本地扫描、智能批量刮削、双语歌词、文件整理、重复清理等全部功能。
-- **离线激活永久授权**：
-  1. 在软件左侧栏底部点击 **「试用剩余 XX 天 · 激活」**，即可查看并一键复制当前设备的 **机器码**（格式为 `MS-XXXX-XXXX-XXXX`）。
+- **社区版（免费体验）**：下载安装包或拉取 Docker 镜像即可直接免费使用，提供 **30 天全功能免费体验**，包含多路径曲库扫描（支持 FLAC / MP3 / WAV / APE / WV / OGG / OPUS / WMA / AIFF / DSF 等 19 种音频格式）、智能批量刮削、双语歌词、广告水印清理、文件整理、重复清理与全屏沉浸播放。
+- **会员版（永久离线授权 + 持续更新）**：
+  1. 在软件左侧栏底部或 **「关于系统」** 页面查看并一键复制当前设备的 **机器码**（格式为 `MS-XXXX-XXXX-XXXX`）。
   2. 联系作者或在爱发电支持获取对应机器码的 **离线激活码**（`MS1-...`）。
-  3. 填入激活码点击「立即激活」即可永久解锁，**支持 NAS / Windows 完全断网环境下离线验证**；重装或重建容器只要保留配置目录（`/config`）即可保持激活状态。
+  3. 填入激活码点击激活即可升级为 **会员版**：**支持 NAS / Windows 完全断网环境下永久离线使用，并享受后续全部持续更新**；激活后侧边栏提示框会自动隐藏，授权信息收纳在「关于系统」中。
+  4. 重装或重建容器只要保留配置目录（`/config`）即可继续保持会员版状态。
 
 ---
 
