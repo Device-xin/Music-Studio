@@ -1,0 +1,17 @@
+services:
+  music-studio:
+    # Docker Hub: k01ng/music-studio:latest
+    # GHCR 镜像备选: ghcr.io/device-xin/music-studio:latest
+    image: k01ng/music-studio:latest
+    container_name: music-studio
+    restart: unless-stopped
+    ports:
+      - "8877:8080"
+    volumes:
+      # 将左侧修改为你 NAS / 服务器上的实际音乐目录和配置目录
+      - ./music:/music
+      - ./config:/config
+    environment:
+      - MUSIC_SCRAPER_MUSIC_DIR=/music
+      - MUSIC_SCRAPER_CONFIG_DIR=/config
+      - TZ=Asia/Shanghai
