@@ -23,6 +23,8 @@ Windows 桌面安装版（开箱即用） · Docker / NAS 容器版（`amd64` / 
 - 同一首歌存了 MP3、M4A、FLAC 几个版本，想整理归档和去重全靠手动翻文件夹。
 
 于是自己动手写了 **Music Studio**——专门解决本地曲库从「扫描入库 → 智能刮削 → 人工微调 → 整理归档 → 本地试听」这一整条链路，尽量做到省心、准确、不折腾。
+我自己的歌单本身比较杂乱，各种风格语言的都有，经过我自己的测试识别率大概在99%以上，仅有少许的歌曲缺少部分元数据。
+<img width="1173" height="492" alt="image" src="https://github.com/user-attachments/assets/a125ad2a-b03a-4983-b048-979ace5a3cdd" />
 
 ---
 
