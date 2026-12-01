@@ -142,10 +142,9 @@ services:
 
 都欢迎直接通过以下方式联系：
 - **GitHub Issues**：[提交问题或功能建议](https://github.com/Device-xin/music-studio/issues)
-- **讨论交流群**（欢迎进群唠嗑、提需求、晒曲库）：
+- **讨论交流群**（欢迎进群唠嗑、提需求、晒曲库，或获取离线激活码）：
 
-> 群二维码占位：后续上传 `docs/screenshots/group_qr.png` 后，将下方注释取消即可在页面展示。
-<!-- ![Music Studio 讨论交流群](docs/screenshots/group_qr.png) -->
+  <img src="docs/screenshots/group_qr.png" width="240" alt="Music Studio 讨论交流群" />
 
 ---
 
