@@ -84,6 +84,8 @@ Windows 桌面安装版（开箱即用） · Docker / NAS 容器版（`amd64` / 
 ## 快速使用（到手即用）
 
 ### 方式一：Windows 桌面安装版（推荐，零依赖开箱即用）
+<img width="3828" height="1689" alt="image" src="https://github.com/user-attachments/assets/0051d1b2-f88d-4ac3-8e9e-7d8b7738eedf" />
+无任何捆绑、外联和发送测试数据等等恶意行为，请大佬们放心使用。
 
 1. 前往 [**Releases 页面**](https://github.com/Device-xin/Music-Studio/releases/latest) 下载 `MusicStudio-Setup-1.0.0.exe`。
 2. 双击安装（支持中文向导，默认创建桌面快捷方式），内置完整运行环境，**无需安装 Python 或打开外部浏览器**。
